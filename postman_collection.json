@@ -1,0 +1,126 @@
+{
+  "info": {
+    "_postman_id": "aerobook-demo-collection",
+    "name": "AeroBook API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Search Flights (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "from",
+              "value": "Mumbai"
+            },
+            {
+              "key": "to",
+              "value": "Delhi"
+            },
+            {
+              "key": "date",
+              "value": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/flights",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "flights"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Flight Details (GET)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/flights/F1001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "flights",
+            "F1001"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Booking (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "flightId",
+              "value": "F1001"
+            },
+            {
+              "key": "name",
+              "value": "Test User"
+            },
+            {
+              "key": "email",
+              "value": "test@example.com"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/book",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "book"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Bookings (API)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/book/api/all",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "book",
+            "api",
+            "all"
+          ]
+        }
+      }
+    }
+  ]
+}
